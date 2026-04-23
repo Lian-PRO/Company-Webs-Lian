@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WebCraft Studio | Creamos tu Página Web Profesional</title>
+    <title>Company Lian Webs | Creamos tu Página Web Profesional</title>
     <style>
         /* ===== RESET & VARIABLES ===== */
         :root {
@@ -1232,15 +1232,13 @@
 </head>
 <body>
 
-    <!-- PARTICLES -->
     <canvas id="particles-canvas"></canvas>
 
-    <!-- NAVBAR -->
     <nav class="navbar" id="navbar">
         <div class="container">
             <a href="#" class="logo">
                 <div class="logo-icon">⚡</div>
-                <span>WebCraft</span>
+                <span>Company Lian Webs</span>
             </a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#inicio">Inicio</a></li>
@@ -1258,12 +1256,11 @@
         </div>
     </nav>
 
-    <!-- HERO -->
     <section class="hero" id="inicio">
         <div class="container">
             <div class="hero-content">
                 <h1>
-                    Creamos <span class="highlight">Páginas Web</span> que Impulsan tu Negocio
+                    Creamos <span class="highlight">Páginas Web</span> con Company Lian Webs
                 </h1>
                 <p>
                     Diseñamos y desarrollamos sitios web modernos, rápidos y optimizados que convierten visitantes en clientes. Tu presencia digital comienza aquí.
@@ -1295,7 +1292,7 @@
                         <div class="mockup-dot"></div>
                         <div class="mockup-dot"></div>
                         <div class="mockup-dot"></div>
-                        <div class="mockup-url">🔒 tu-sitio-web.com</div>
+                        <div class="mockup-url">🔒 company-lian-webs.com</div>
                     </div>
                     <div class="mockup-body">
                         <div class="mockup-line"></div>
@@ -1310,7 +1307,6 @@
         </div>
     </section>
 
-    <!-- SERVICES -->
     <section class="services section" id="servicios">
         <div class="container">
             <div class="section-title fade-in">
@@ -1352,7 +1348,6 @@
         </div>
     </section>
 
-    <!-- PORTFOLIO -->
     <section class="portfolio section" id="portafolio">
         <div class="container">
             <div class="section-title fade-in">
@@ -1442,7 +1437,6 @@
         </div>
     </section>
 
-    <!-- PRICING -->
     <section class="pricing section" id="precios">
         <div class="container">
             <div class="section-title fade-in">
@@ -1451,9 +1445,9 @@
             </div>
             <div class="pricing-grid">
                 <div class="pricing-card fade-in">
-                    <h3>Básico</h3>
+                    <h3>Básico (S26 Ultra)</h3>
                     <p style="color: var(--gray); font-size: 0.9rem;">Ideal para empezar</p>
-                    <div class="price">$299<small> USD</small></div>
+                    <div class="price">$1299<small> USD</small></div>
                     <ul class="pricing-features">
                         <li><span class="check">✓</span> Hasta 5 páginas</li>
                         <li><span class="check">✓</span> Diseño responsive</li>
@@ -1469,7 +1463,7 @@
                     <div class="pricing-badge">⭐ Más Popular</div>
                     <h3>Profesional</h3>
                     <p style="color: var(--gray); font-size: 0.9rem;">Para negocios en crecimiento</p>
-                    <div class="price">$599<small> USD</small></div>
+                    <div class="price">$1599<small> USD</small></div>
                     <ul class="pricing-features">
                         <li><span class="check">✓</span> Hasta 15 páginas</li>
                         <li><span class="check">✓</span> Diseño premium responsive</li>
@@ -1484,7 +1478,7 @@
                 <div class="pricing-card fade-in">
                     <h3>E-commerce</h3>
                     <p style="color: var(--gray); font-size: 0.9rem;">Venta online completa</p>
-                    <div class="price">$999<small> USD</small></div>
+                    <div class="price">$2499<small> USD</small></div>
                     <ul class="pricing-features">
                         <li><span class="check">✓</span> Páginas ilimitadas</li>
                         <li><span class="check">✓</span> Tienda online completa</li>
@@ -1500,7 +1494,6 @@
         </div>
     </section>
 
-    <!-- PROCESS -->
     <section class="process section" id="proceso">
         <div class="container">
             <div class="section-title fade-in">
@@ -1532,7 +1525,6 @@
         </div>
     </section>
 
-    <!-- TESTIMONIALS -->
     <section class="testimonials section" id="testimonios">
         <div class="container">
             <div class="section-title fade-in">
@@ -1543,7 +1535,7 @@
                 <div class="testimonial-track" id="testimonialTrack">
                     <div class="testimonial-card">
                         <div class="stars">★★★★★</div>
-                        <blockquote>"WebCraft transformó completamente nuestra presencia online. Las ventas aumentaron un 150% en los primeros 3 meses. ¡Increíble trabajo!"</blockquote>
+                        <blockquote>"Company Lian Webs transformó completamente nuestra presencia online. Las ventas aumentaron un 150% en los primeros 3 meses."</blockquote>
                         <div class="testimonial-author">
                             <div class="testimonial-avatar">MC</div>
                             <div>
@@ -1584,7 +1576,6 @@
         </div>
     </section>
 
-    <!-- CTA -->
     <section class="cta section">
         <div class="container">
             <div class="cta-box fade-in">
@@ -1595,7 +1586,6 @@
         </div>
     </section>
 
-    <!-- CONTACT -->
     <section class="contact section" id="contacto">
         <div class="container">
             <div class="section-title fade-in">
@@ -1611,7 +1601,7 @@
                             <div class="contact-item-icon">📧</div>
                             <div class="contact-item-text">
                                 <h4>Email</h4>
-                                <p>info@webcraftstudio.com</p>
+                                <p>info@companylianwebs.com</p>
                             </div>
                         </div>
                         <div class="contact-item">
@@ -1669,14 +1659,13 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="#" class="logo">
                         <div class="logo-icon">⚡</div>
-                        <span>WebCraft</span>
+                        <span>Company Lian Webs</span>
                     </a>
                     <p>Creamos páginas web profesionales que impulsan el crecimiento de tu negocio. Tu éxito digital es nuestra misión.</p>
                     <div class="footer-social">
@@ -1717,18 +1706,15 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2026 WebCraft Studio. Todos los derechos reservados. Hecho con ❤️ para tu negocio.</p>
+                <p>© 2026 Company Lian Webs. Todos los derechos reservados. Hecho con ❤️ para tu negocio.</p>
             </div>
         </div>
     </footer>
 
-    <!-- SCROLL TO TOP -->
     <button class="scroll-top" id="scrollTop">↑</button>
 
-    <!-- TOAST -->
     <div class="toast" id="toast">✅ ¡Mensaje enviado con éxito! Te contactaremos pronto.</div>
 
-    <!-- ===== JAVASCRIPT ===== -->
     <script>
         // ===== PARTICLES BACKGROUND =====
         const canvas = document.getElementById('particles-canvas');
@@ -1981,9 +1967,6 @@
                 }
             });
         });
-
-        // ===== TYPING EFFECT FOR HERO (optional enhancement) =====
-        const heroTitle = document.querySelector('.hero-content h1');
 
         // ===== ACTIVE NAV LINK HIGHLIGHT =====
         const sections = document.querySelectorAll('section[id]');
